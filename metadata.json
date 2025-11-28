@@ -1,0 +1,7 @@
+{
+  "name": "Nexus Call Assistant",
+  "description": "An automated AI call attender that screens calls, handles conversations, and maintains intelligent summaries for personal use.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
